@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-brand-black text-brand-cream font-body antialiased;
+  }
+
+  ::selection {
+    @apply bg-brand-green/30 text-brand-cream;
+  }
+}
+
+@layer components {
+  .section-padding {
+    @apply px-6 py-20 md:px-12 lg:px-20 xl:px-32 lg:py-28;
+  }
+
+  .green-gradient {
+    @apply bg-gradient-to-r from-brand-green to-brand-green-light bg-clip-text text-transparent;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-8 py-3.5 bg-brand-green text-brand-black font-heading font-semibold text-sm uppercase tracking-widest transition-all duration-300 hover:bg-brand-green-light hover:shadow-[0_0_30px_rgba(90,158,114,0.3)];
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center px-8 py-3.5 border border-brand-green text-brand-green font-heading font-semibold text-sm uppercase tracking-widest transition-all duration-300 hover:bg-brand-green hover:text-brand-black;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a2a2a;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #5a9e72;
+}
