@@ -17,7 +17,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Dott. Luca Russo | Sport & Wellness - Specialista Attività Motoria",
+  title: "Dott. Luca Russo | Sport & Wellness | Posturology - Specialista Attività Motoria",
   description:
     "Specialista in posturologia, preparazione atletica, EMS training, Bike Infrared & Vacuum, panca WBS e preparazione padel. Trasforma il tuo corpo con programmi personalizzati.",
   keywords: [
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     "sport e wellness",
   ],
   openGraph: {
-    title: "Dott. Luca Russo | Sport & Wellness",
+    title: "Dott. Luca Russo | Sport & Wellness | Posturology",
     description:
       "Specialista dell'attività motoria: posturologia, EMS, preparazione atletica personalizzata.",
     type: "website",

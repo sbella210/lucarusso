@@ -8,6 +8,7 @@ const navLinks = [
   { label: "Servizi", href: "#servizi" },
   { label: "Chi Sono", href: "#chi-sono" },
   { label: "Metodo", href: "#metodo" },
+  { label: "Webinar", href: "/webinar" },
   { label: "Contatti", href: "#contatti" },
 ];
 
@@ -40,7 +41,7 @@ export default function Navbar() {
               DOTT. LUCA RUSSO
             </span>
             <span className="text-[10px] tracking-[0.25em] text-brand-muted uppercase">
-              Sport & Wellness
+              Sport & Wellness | Posturology
             </span>
           </a>
 

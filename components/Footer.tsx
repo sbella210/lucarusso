@@ -4,6 +4,7 @@ const quickLinks = [
   { label: "Servizi", href: "#servizi" },
   { label: "Chi Sono", href: "#chi-sono" },
   { label: "Metodo", href: "#metodo" },
+  { label: "Webinar", href: "/webinar" },
   { label: "Contatti", href: "#contatti" },
 ];
 
@@ -35,7 +36,7 @@ export default function Footer() {
               </span>
               <br />
               <span className="text-[10px] tracking-[0.25em] text-brand-muted uppercase">
-                Sport & Wellness
+                Sport & Wellness | Posturology
               </span>
             </div>
             <p className="text-brand-muted text-sm leading-relaxed mb-6">
@@ -114,7 +115,7 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="mt-16 pt-8 border-t border-brand-border flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-brand-muted text-xs">
-            &copy; {new Date().getFullYear()} Dott. Luca Russo Sport & Wellness.
+            &copy; {new Date().getFullYear()} Dott. Luca Russo Sport & Wellness | Posturology.
             Tutti i diritti riservati.
           </p>
           <p className="text-brand-muted/50 text-xs">

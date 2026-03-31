@@ -42,7 +42,7 @@ export default function About() {
           >
             <div className="relative aspect-[3/4] max-w-md mx-auto lg:mx-0">
               <Image
-                src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&q=80"
+                src="https://methodweb.it/wp-content/uploads/2026/02/LucaRusso-top-1920x1080-1.jpg"
                 alt="Dott. Luca Russo - Specialista Sport e Wellness"
                 fill
                 className="object-cover rounded-sm"

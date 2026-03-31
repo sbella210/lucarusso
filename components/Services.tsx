@@ -18,7 +18,7 @@ const services = [
     description:
       "Programmi personalizzati per la correzione posturale, il miglioramento dell'equilibrio muscolare e la risoluzione di problematiche muscolo-scheletriche. Analisi posturale completa e protocolli mirati.",
     image:
-      "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600&q=80",
+      "https://methodweb.it/wp-content/uploads/2023/05/posturale-1.jpg",
   },
   {
     icon: Zap,
@@ -26,7 +26,7 @@ const services = [
     description:
       "Elettro Mio-Stimolazione Attiva: allenamento ad alta intensità con tecnologia EMS per massimizzare i risultati in minor tempo. Tonificazione profonda, dimagrimento e potenziamento muscolare.",
     image:
-      "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=600&q=80",
+      "https://methodweb.it/wp-content/uploads/2026/02/man-doing-warm-up-dark-room-scaled.jpg",
   },
   {
     icon: Bike,
@@ -34,7 +34,7 @@ const services = [
     description:
       "Tecnologia combinata infrarossi e vacuum per un'azione mirata su circolazione, drenaggio linfatico e riduzione del grasso localizzato. Risultati visibili e misurabili.",
     image:
-      "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600&q=80",
+      "https://methodweb.it/wp-content/uploads/2023/05/infrastar2.png",
   },
   {
     icon: BarChart3,
@@ -42,7 +42,7 @@ const services = [
     description:
       "Well Back System: decompressione della colonna vertebrale e potenziamento del core. Rinforzo dei muscoli centrali e profondi per una stabilità posturale ottimale e prevenzione del dolore.",
     image:
-      "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=600&q=80",
+      "https://methodweb.it/wp-content/uploads/2023/05/sfondomethod_crio.jpg",
   },
   {
     icon: Dumbbell,
@@ -50,7 +50,7 @@ const services = [
     description:
       "Programmi di allenamento funzionale per migliorare la performance negli sport agonistici e amatoriali. Forza, resistenza, agilità e coordinazione in circuiti dinamici personalizzati.",
     image:
-      "https://images.unsplash.com/photo-1549060279-7e168fcee0c2?w=600&q=80",
+      "https://methodweb.it/wp-content/uploads/2023/05/personal-tr.jpg",
   },
   {
     icon: Target,
@@ -58,7 +58,7 @@ const services = [
     description:
       "Preparazione atletica specialistica per il padel: esplosività, resistenza, mobilità articolare e prevenzione infortuni. Programmi specifici per giocatori agonisti e amatoriali.",
     image:
-      "https://images.unsplash.com/photo-1554068865-24cecd4e34b8?w=600&q=80",
+      "https://methodweb.it/wp-content/uploads/2024/11/Davide-Magro-pT.jpg",
   },
 ];
 
